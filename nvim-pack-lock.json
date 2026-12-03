@@ -17,7 +17,7 @@
       "src": "https://github.com/coder/claudecode.nvim"
     },
     "claudinho.nvim": {
-      "rev": "a6c29f2128d8b56933c0cc72d5f23763c61569f5",
+      "rev": "c822071ffded2b98e737ec36f17f2120e760090b",
       "src": "https://github.com/pedrohrb7/claudinho.nvim",
       "version": "'develop'"
     },
